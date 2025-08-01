@@ -22,7 +22,7 @@ app.use(express.json());
 
 //router
 app.use('/api',require('./routes/authRoutes'))
-//app.use('/test',require('./routes/testRoute'))
+app.use('/test',require('./routes/testRoute'))
 app.use('/api/admin',require('./routes/productRoutes'))
 app.use('/api/product',require('./routes/cartRoutes'))
 
